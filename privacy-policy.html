@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RamStream — Privacy Policy</title>
+<style>
+  body { max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 6rem;
+         font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+         color: #1a1a1a; background: #fff; }
+  h1 { font-size: 1.9rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.2rem; margin-top: 2.25rem; }
+  .meta { color: #666; font-size: .9rem; margin-bottom: 2rem; }
+  code { background: #f4f4f4; padding: .1rem .35rem; border-radius: 3px; font-size: .9em; }
+  ul { padding-left: 1.25rem; }
+  li { margin-bottom: .4rem; }
+  a { color: #0b5fff; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e8e8e8; background: #121212; }
+    .meta { color: #999; }
+    code { background: #262626; }
+    a { color: #6ea8ff; }
+  }
+</style>
+</head>
+<body>
+
+<h1>RamStream — Privacy Policy</h1>
+<p class="meta">Effective 9 August 2026 · Last updated 9 August 2026</p>
+
+<p>This policy covers the RamStream mobile app (<code>com.bellabs.ramstream_mobile</code>)
+and the RamStream TV app (<code>com.bellabs.ramstream_tv</code>), published by BellAbs.
+Both are referred to below as "the app".</p>
+
+<h2>The short version</h2>
+<p>The app has no accounts and no sign-in. We do not collect your name, email address,
+location, contacts, or any information about what you watch. Your playlists and their
+credentials stay on your device. The only information that leaves your device to reach
+us is anonymous crash diagnostics.</p>
+
+<h2>What the app is</h2>
+<p>RamStream is a media player. It contains no video content of its own. It plays
+playlists that you supply from a provider you have chosen and are legally entitled to
+use. We are not a content provider, and we have no relationship with, and no visibility
+into, whatever service you configure.</p>
+
+<h2>Information stored on your device only</h2>
+<p>The following is written to the app's private storage on your device and is never
+transmitted to us:</p>
+<ul>
+  <li>Playlist details you enter — name, server URL, and username</li>
+  <li>Playlist passwords, encrypted with AES-256 before being written to storage</li>
+  <li>Channel, movie, series, and category data downloaded from your provider</li>
+  <li>Electronic programme guide (EPG) data</li>
+  <li>Your favourites, playback positions, and app settings</li>
+  <li>Your parental-control PIN, stored as a one-way hash, never in plain text</li>
+</ul>
+<p>This data is removed when you uninstall the app or clear its storage. It is not
+backed up to our servers because we do not operate any.</p>
+
+<h2>Connections the app makes</h2>
+<p>The app connects directly from your device to the playlist server you configured, in
+order to fetch your playlist and stream media. Your credentials are sent to that server
+for authentication, exactly as they would be by any other player. That connection is
+between you and your provider — we are not a party to it and we receive nothing from it.</p>
+<p>Some providers serve their playlists and streams over unencrypted HTTP rather than
+HTTPS. Because this is common in this category, the app permits unencrypted connections.
+Where a provider offers HTTPS, we recommend configuring your playlist with an
+<code>https://</code> URL so that your credentials are encrypted in transit.</p>
+
+<h2>Information we do receive</h2>
+<p>The app uses Google Firebase Crashlytics to report crashes and stability problems so
+that we can fix them. When the app crashes or encounters an error, Crashlytics may send:</p>
+<ul>
+  <li>Crash logs and stack traces</li>
+  <li>Diagnostic information — device model, operating system version, app version,
+      available memory, and the state of the app at the time of the crash</li>
+  <li>A randomly generated installation identifier that lets us group multiple crash
+      reports from the same installation</li>
+</ul>
+<p>This information is not linked to your identity, and we have no way to connect it to
+you, to your playlist, or to anything you have watched. It is transmitted over an
+encrypted connection and is used solely to diagnose and fix defects. It is not sold, and
+it is not shared with anyone for advertising or marketing.</p>
+<p>Firebase Crashlytics is provided by Google. Its handling of this data is governed by
+the <a href="https://firebase.google.com/support/privacy">Firebase privacy documentation</a>
+and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
+The installation identifier is reset if you uninstall and reinstall the app.</p>
+
+<h2>What we do not do</h2>
+<ul>
+  <li>No advertising, and no advertising SDKs</li>
+  <li>No analytics of your behaviour in the app — no screen tracking, no usage profiling</li>
+  <li>No advertising identifier is collected</li>
+  <li>No location data is collected or requested</li>
+  <li>No access to your contacts, messages, calendar, photos, camera, or microphone</li>
+  <li>No selling or sharing of personal information with third parties</li>
+  <li>No record of what you watch, on our side or anywhere else</li>
+</ul>
+
+<h2>Permissions the app requests</h2>
+<ul>
+  <li><strong>Internet</strong> and <strong>network state</strong> — to reach the
+      playlist server you configured and to detect connectivity changes</li>
+  <li><strong>Foreground service (media playback)</strong> — to keep playback running
+      with a media notification when the app is in the background</li>
+  <li><strong>Wake lock</strong> — to keep the screen on during playback</li>
+</ul>
+<p>The app requests no sensitive runtime permissions.</p>
+
+<h2>Deleting your data</h2>
+<p>Because the app stores everything locally and has no account system, you delete all of
+your data by uninstalling the app, or by clearing its storage from Android Settings. You
+can also remove individual playlists from within the app at any time.</p>
+<p>Crash diagnostics cannot be deleted on an individual basis, because they carry no
+information identifying you and there is no way for us to determine which reports came
+from a particular person. Crash data is retained by Firebase Crashlytics for up to 90
+days.</p>
+
+<h2>Children</h2>
+<p>The app is intended for users aged 18 and over. We do not knowingly collect any
+information from children. The app includes optional parental controls — a startup PIN,
+adult-category filtering that is enabled by default, per-category locks, and daily
+viewing limits — but these are tools for the account holder, and they do not make the
+app suitable for children.</p>
+
+<h2>Your rights</h2>
+<p>Depending on where you live, you may have rights of access, correction, deletion, and
+portability over personal data held about you. In practice we hold no personal data about
+you at all — there is no profile to access, correct, or export. If you believe otherwise,
+contact us at the address below and we will respond within 30 days.</p>
+
+<h2>Changes to this policy</h2>
+<p>If this policy changes materially, we will update the date at the top of this page and
+note the change in the app's release notes on Google Play. Continued use of the app after
+a change means you accept the revised policy.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy or about privacy in the app:
+<a href="mailto:tanifor.tamah@gmail.com">tanifor.tamah@gmail.com</a></p>
+
+</body>
+</html>
