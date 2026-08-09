@@ -1,0 +1,31 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="demo.live.1" tvg-name="Demo Channel One" group-title="Demo Live",Demo Channel One
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="demo.live.2" tvg-name="Demo Channel Two" group-title="Demo Live",Demo Channel Two
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_4x3/bipbop_4x3_variant.m3u8
+#EXTINF:-1 tvg-id="demo.live.3" tvg-name="Demo Channel Three" group-title="Demo Live",Demo Channel Three
+https://test-streams.mux.dev/pts_shift/master.m3u8
+#EXTINF:-1 tvg-id="demo.live.4" tvg-name="Demo Channel Four" group-title="Demo Live",Demo Channel Four
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+#EXTINF:-1 tvg-id="demo.news.1" tvg-name="Demo News" group-title="Demo News",Demo News Channel
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="demo.sports.1" tvg-name="Demo Sports" group-title="Demo Sports",Demo Sports Channel
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_4x3/bipbop_4x3_variant.m3u8
+#EXTINF:-1 tvg-id="demo.vod.1" tvg-name="Big Buck Bunny" group-title="Demo Movies",Big Buck Bunny
+https://media.w3.org/2010/05/bunny/movie.mp4
+#EXTINF:-1 tvg-id="demo.vod.2" tvg-name="Sintel" group-title="Demo Movies",Sintel
+https://media.w3.org/2010/05/sintel/trailer.mp4
+#EXTINF:-1 tvg-id="demo.vod.3" tvg-name="Sintel (720p)" group-title="Demo Movies",Sintel 720p
+https://download.blender.org/durian/trailer/sintel_trailer-720p.mp4
+#EXTINF:-1 tvg-id="demo.vod.4" tvg-name="Big Buck Bunny Short" group-title="Demo Movies",Big Buck Bunny Short
+https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/720/Big_Buck_Bunny_720_10s_1MB.mp4
+#EXTINF:-1 tvg-id="demo.vod.5" tvg-name="Open Movie Sampler" group-title="Demo Movies",Open Movie Sampler
+https://media.w3.org/2010/05/bunny/movie.mp4
+#EXTINF:-1 tvg-id="demo.series.1" tvg-name="Demo Series S01E01" group-title="Demo Series",Demo Series S01E01 - Pilot
+https://media.w3.org/2010/05/sintel/trailer.mp4
+#EXTINF:-1 tvg-id="demo.series.2" tvg-name="Demo Series S01E02" group-title="Demo Series",Demo Series S01E02 - Second Light
+https://media.w3.org/2010/05/bunny/movie.mp4
+#EXTINF:-1 tvg-id="demo.series.3" tvg-name="Demo Series S01E03" group-title="Demo Series",Demo Series S01E03 - The Long Road
+https://download.blender.org/durian/trailer/sintel_trailer-720p.mp4
+#EXTINF:-1 tvg-id="demo.series.4" tvg-name="Demo Series S02E01" group-title="Demo Series",Demo Series S02E01 - New Dawn
+https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/720/Big_Buck_Bunny_720_10s_1MB.mp4
